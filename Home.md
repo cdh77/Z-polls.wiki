@@ -40,7 +40,3 @@ Author: [@cdh77](https://github.com/cdh77)
 
 Contributors: [@IgnisDa](https://github.com/IgnisDa)
 
-## License
-MIT License
-
-Copyright © 2020 cdh77
