@@ -5,12 +5,6 @@ Welcome to the Z-polls wiki!
 
 [Site hosted on pythonanywhere(has bugs)](https://cdh77.pythonanywhere.com/polls)
 
-### Contributing guidelines
-
-[CONTRIBUTING](https://github.com/cdh77/Z-polls/blob/master/CONTRIBUTING.md)
-
-[CODE OF CONDUCT](https://github.com/cdh77/Z-polls/blob/master/CODE_OF_CONDUCT.md)
-
 ### Getting Started
 
 Make sure you're using python3 (preferably 3.8, 3.7, 3.6) and have pip installed.
