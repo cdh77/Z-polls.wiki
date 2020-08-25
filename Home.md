@@ -34,9 +34,4 @@ python3 manage.py runserver
 Then enter the link provided by your terminal in your browser.
 
 
-## Team
-
-Author: [@cdh77](https://github.com/cdh77)
-
-Contributors: [@IgnisDa](https://github.com/IgnisDa)
 
